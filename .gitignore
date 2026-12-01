@@ -1,0 +1,24 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+*.pyd
+*.whl
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+target/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+playwright-report/
+test-results/
+web/public/wasm/
+
+
+# packaging
+*.egg-info/
+.eggs/

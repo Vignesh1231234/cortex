@@ -1,0 +1,14 @@
+.git
+.env
+.env.local
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.coverage
+**/target
+**/node_modules
+**/.next
+**/test-results
+**/playwright-report
+**/*.tsbuildinfo
+
