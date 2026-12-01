@@ -1,65 +1,40 @@
 <div align="center">
 
-<img src="docs/assets/hero.svg" alt="CORTEX — personal knowledge engine" width="100%"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/hero.svg">
+  <img src="docs/assets/cortex-banner.gif" alt="CORTEX personal knowledge engine" width="100%">
+</picture>
 
-<br/>
+# CORTEX
 
-# 🧠 CORTEX
+**Search your own documents and follow every citation back to its source.**
 
-### Your research. Within reach. &nbsp;·&nbsp; *a personal knowledge engine*
+[Demo](#-see-it-in-action) · [Quick start](#-quick-start) · [Architecture](#-architecture) · [Benchmarks](#-benchmark-snapshot) · [API reference](docs/API.md)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Drop+in+PDFs%2C+Markdown+%26+text+%E2%80%94+or+a+public+URL;BM25+%E2%9C%9A+pgvector+cosine+%E2%9C%9A+reciprocal-rank+fusion;Streaming+answers+with+clickable+%5B1%5D+citations;Workspace-scoped+API+keys+%C2%B7+rate+limits+%C2%B7+usage+analytics;Rust+core+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+WASM+preview" alt="animated feature ticker"/>
+[![CORTEX CI](https://github.com/Vignesh1231234/cortex/actions/workflows/ci.yml/badge.svg)](https://github.com/Vignesh1231234/cortex/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/License-MIT-7959DE)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/Vignesh1231234/cortex?style=flat&color=7959DE)](https://github.com/Vignesh1231234/cortex/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/Vignesh1231234/cortex?color=7959DE)](https://github.com/Vignesh1231234/cortex/issues)
 
-<br/>
+![Rust](https://img.shields.io/badge/Rust-14121F?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python%203.12-255A83?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-087B6E?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-14121F?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-275D99?style=for-the-badge&logo=typescript&logoColor=white)
 
-<!-- ===================== SKILL BADGES ===================== -->
-### 🛠️ Skills & Tech Stack
-
-<p>
-<img src="https://img.shields.io/badge/Rust-1.100-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-0.121-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pydantic-2-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Alembic-1.15-6BA81E?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/pgvector-0.8-4169E1?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-7-DC382C?style=for-the-badge&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/arq-0.26-DC382C?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/shadcn--style-components-000000?style=for-the-badge&logo=shadcnui&logoColor=white"/>
-<img src="https://img.shields.io/badge/Recharts-3-22B5BF?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyO3-0.27-000000?style=for-the-badge&logo=rust&logoColor=white"/>
-<img src="https://img.shields.io/badge/wasm--bindgen-0.2.130-654FF0?style=for-the-badge&logo=webassembly&logoColor=white"/>
-<img src="https://img.shields.io/badge/WASM-Preview-654FF0?style=for-the-badge&logo=webassembly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-local-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-CI-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ruff-lint-D7FF64?style=for-the-badge&logo=ruff&logoColor=black"/>
-<img src="https://img.shields.io/badge/Playwright-E2E-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white"/>
-<img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge&logoColor=white"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/CI-GitHub_Actions-6254ac"/>
-<img src="https://img.shields.io/badge/Core-Rust-6254ac"/>
-<img src="https://img.shields.io/badge/API-Python_3.12-6254ac"/>
-<img src="https://img.shields.io/badge/Deploy-Docker_Compose-6254ac"/>
-<img src="https://img.shields.io/badge/PRs-welcome-6254ac"/>
-<img src="https://img.shields.io/github/last-commit/Vignesh1231234/cortex?label=last%20commit&color=6254ac"/>
-<img src="https://img.shields.io/github/stars/Vignesh1231234/cortex?style=flat&color=6254ac"/>
-<img src="https://img.shields.io/github/forks/Vignesh1231234/cortex?style=flat&color=6254ac"/>
-<img src="https://img.shields.io/github/issues/Vignesh1231234/cortex?color=6254ac"/>
-<img src="https://img.shields.io/github/repo-size/Vignesh1231234/cortex?color=6254ac"/>
-</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-305881?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-963532?style=flat-square&logo=redis&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-6445BD?style=flat-square&logo=webassembly&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-176693?style=flat-square&logo=docker&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-302642?style=flat-square&logo=ollama&logoColor=white)
 
 </div>
 
-<img src="docs/assets/divider.svg" width="100%" alt=""/>
+| Backend verification | Browser verification | BM25 benchmark |
+| :--- | :--- | :--- |
+| **16 tests · 83% coverage** | **4 Chromium smoke tests** | **10,000 documents · 10.63 ms p95** |
+
+The benchmark measures Rust BM25 through PyO3 on a local synthetic corpus. [Method, Python baseline, and memory results](docs/BENCHMARKS.md)
 
 ## ✨ What is CORTEX?
 
@@ -83,7 +58,7 @@ A decision recorded in a PDF or a meeting note is useful only if you can find it
 <div align="center">
 
 ### 🎞️ Watch the demo
-**Search → hybrid match → streamed answer → clickable citation → light theme.** (No backend needed — demo mode.)
+**Search the sample library, open a cited answer, and switch to light mode.** The recording uses the built-in demo. Hybrid retrieval and model streaming are available in a connected workspace.
 
 [![CORTEX demo recording](docs/assets/demo.gif)](docs/assets/demo.mp4)
 
@@ -164,6 +139,12 @@ The demo uses sample documents and extracts matching passages locally. Connectin
 <img src="docs/assets/divider.svg" width="100%" alt=""/>
 
 ## 🏗️ Architecture
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/divider.svg">
+  <img src="docs/assets/cortex-pipeline.gif" alt="Sources are extracted, chunked, indexed for search, retrieved, and cited in a streamed answer." width="100%">
+</picture>
+
 
 ```mermaid
 flowchart LR
