@@ -78,6 +78,49 @@ A decision recorded in a PDF or a meeting note is useful only if you can find it
 
 <img src="docs/assets/divider.svg" width="100%" alt=""/>
 
+## 🎬 See it in action
+
+<div align="center">
+
+### 🎞️ Watch the demo
+**Search → hybrid match → streamed answer → clickable citation → light theme.** (No backend needed — demo mode.)
+
+[![CORTEX demo recording](docs/assets/demo.gif)](docs/assets/demo.mp4)
+
+**▶️ [Watch video (MP4)](docs/assets/demo.mp4)** &nbsp;·&nbsp; **[WebM](docs/assets/demo.webm)** &nbsp;·&nbsp; **[Animated GIF](docs/assets/demo.gif)**
+
+<details>
+<summary>📹 Embedded video player</summary>
+<br/>
+<video src="https://raw.githubusercontent.com/Vignesh1231234/cortex/main/docs/assets/demo.mp4" controls loop muted playsinline width="820"></video>
+</details>
+
+</div>
+
+### 📸 Screenshots
+
+<div align="center">
+
+| 🏠 Home workspace | 🔎 Command palette search |
+| :--: | :--: |
+| <img src="docs/assets/shot-home.png" width="420" alt="CORTEX home workspace"/> | <img src="docs/assets/shot-search.png" width="420" alt="CORTEX command palette search results"/> |
+
+| 💬 Streamed answer | 🎯 Clickable citation |
+| :--: | :--: |
+| <img src="docs/assets/shot-chat.png" width="420" alt="CORTEX streamed answer"/> | <img src="docs/assets/shot-citation.png" width="420" alt="CORTEX highlighted citation"/> |
+
+| 🌞 Light theme | 📚 Library |
+| :--: | :--: |
+| <img src="docs/assets/shot-light.png" width="420" alt="CORTEX light theme"/> | <img src="docs/assets/shot-library.png" width="420" alt="CORTEX library view"/> |
+
+| 🧭 About page | 📱 Mobile |
+| :--: | :--: |
+| <img src="docs/assets/shot-about.png" width="420" alt="CORTEX about page"/> | <img src="docs/assets/shot-mobile.png" width="240" alt="CORTEX mobile view"/> |
+
+</div>
+
+<img src="docs/assets/divider.svg" width="100%" alt=""/>
+
 ## 🚀 Quick start
 
 Install **Docker Compose** and **Python 3.12+**. Allow disk space for local Ollama models.
